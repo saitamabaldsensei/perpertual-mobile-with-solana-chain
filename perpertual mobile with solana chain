@@ -1,0 +1,26 @@
+struct Position {
+    address trader;
+    uint256 collateral;
+    uint256 size;
+    uint256 entryPrice;
+    uint256 leverage;
+    bool isLong;
+    bool isOpen;
+}
+
+function openPosition(
+    uint256 collateral,
+    uint256 leverage,
+    bool isLong
+) external {
+    // Deposit collateral
+    // Calculate position size
+    // Record entry price
+    // Create trading position
+}
+
+function closePosition(uint256 positionId) external {
+    // Calculate profit or loss
+    // Update collateral
+    // Close trading position
+}
